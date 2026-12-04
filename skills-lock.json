@@ -1,54 +1,124 @@
 {
-  "version": 2,
   "skills": {
     "chrome-extensions": {
-      "source": "GoogleChrome/modern-web-guidance",
-      "sourceType": "github",
-      "skillPath": "skills/chrome-extensions/SKILL.md",
+      "commit": "64a6d708f5a43f2cd3fde5d4d7db3905ba1bdf65",
       "computedHash": "802ef1e0135ebd69e0eec533914754ba8ed0f080af86e55400de6e7fb22e6bae",
-      "commit": "64a6d708f5a43f2cd3fde5d4d7db3905ba1bdf65"
+      "skillPath": "skills/chrome-extensions/SKILL.md",
+      "source": "GoogleChrome/modern-web-guidance",
+      "sourceType": "github"
+    },
+    "mreq-apply": {
+      "commit": "cfead4f3f7a575a16fe25a77d18426e3e890cfba",
+      "computedHash": "d8e87ff6c2c135edf81fc7744d87c8af9148ec40da6105a2ef5839e41cec0e7c",
+      "skillPath": "skills/mreq-apply/SKILL.md",
+      "source": "seanmars/mreq",
+      "sourceType": "github"
+    },
+    "mreq-close": {
+      "commit": "cfead4f3f7a575a16fe25a77d18426e3e890cfba",
+      "computedHash": "44fa69cbe4a9891684553573ba8d01d3b89756d124700474afaed1bce748da37",
+      "skillPath": "skills/mreq-close/SKILL.md",
+      "source": "seanmars/mreq",
+      "sourceType": "github"
+    },
+    "mreq-define": {
+      "commit": "cfead4f3f7a575a16fe25a77d18426e3e890cfba",
+      "computedHash": "8c0dbf28a6729161675a414b95fc6e7efa66c4c4a3e237e049003c44d8b2eccd",
+      "skillPath": "skills/mreq-define/SKILL.md",
+      "source": "seanmars/mreq",
+      "sourceType": "github"
+    },
+    "mreq-govern": {
+      "commit": "cfead4f3f7a575a16fe25a77d18426e3e890cfba",
+      "computedHash": "342b07444d82ca09c14eabe15efd8a0c13f257955e43945cc35fc2b4a77cfb62",
+      "skillPath": "skills/mreq-govern/SKILL.md",
+      "source": "seanmars/mreq",
+      "sourceType": "github"
+    },
+    "mreq-graph": {
+      "commit": "cfead4f3f7a575a16fe25a77d18426e3e890cfba",
+      "computedHash": "58160d7eac073a274b8624f9f8e3ddfc0c6dc8d283fe7a0b3bb3a63a133ec52c",
+      "skillPath": "skills/mreq-graph/SKILL.md",
+      "source": "seanmars/mreq",
+      "sourceType": "github"
+    },
+    "mreq-grill": {
+      "commit": "cfead4f3f7a575a16fe25a77d18426e3e890cfba",
+      "computedHash": "e993d6d913fc0c587d0a42d93d32737beafe99daed361bb2326acc19ae9b9b00",
+      "skillPath": "skills/mreq-grill/SKILL.md",
+      "source": "seanmars/mreq",
+      "sourceType": "github"
+    },
+    "mreq-how": {
+      "commit": "cfead4f3f7a575a16fe25a77d18426e3e890cfba",
+      "computedHash": "670d52b5dd02c57873acd2f1f59e79efc76662a8d7e1123b1fa7fce844223dd4",
+      "skillPath": "skills/mreq-how/SKILL.md",
+      "source": "seanmars/mreq",
+      "sourceType": "github"
+    },
+    "mreq-pro": {
+      "commit": "cfead4f3f7a575a16fe25a77d18426e3e890cfba",
+      "computedHash": "fd195e7ba60fb309cdfc6b55be2f132630115644b4ec257da9b7e50656681158",
+      "skillPath": "skills/mreq-pro/SKILL.md",
+      "source": "seanmars/mreq",
+      "sourceType": "github"
+    },
+    "mreq-setting": {
+      "commit": "cfead4f3f7a575a16fe25a77d18426e3e890cfba",
+      "computedHash": "e5e8319f32cfcb37603246e57b794cc64fb0ab311e9a2d6d908358137bbaa653",
+      "skillPath": "skills/mreq-setting/SKILL.md",
+      "source": "seanmars/mreq",
+      "sourceType": "github"
+    },
+    "mreq-terms": {
+      "commit": "cfead4f3f7a575a16fe25a77d18426e3e890cfba",
+      "computedHash": "76db014c481bde0a8f7c83d286d56e752c65c81c29fe7c471c4b8962279195ef",
+      "skillPath": "skills/mreq-terms/SKILL.md",
+      "source": "seanmars/mreq",
+      "sourceType": "github"
     },
     "sepia": {
-      "source": "Nanako0129/sepia",
-      "sourceType": "github",
+      "commit": "2768ddc16dddc3ace1ea2f98b1682f6a464a9906",
+      "computedHash": "3ef225e3e167a7ff2ef59610c4aadb40cc428b57340d058b74a8b19b166a4215",
       "skillPath": "skills/sepia/SKILL.md",
-      "computedHash": "56c1bfc4bfe4f002d834fd87547e9648ab53df5787225b131f28765b44a22f69",
-      "commit": "0eb11d6c64c962fcc35f596c167c6e38045d6cb8"
+      "source": "Nanako0129/sepia",
+      "sourceType": "github"
     },
     "sepia-hemingway": {
-      "source": "Nanako0129/sepia",
-      "sourceType": "github",
-      "skillPath": "skills/sepia-hemingway/SKILL.md",
+      "commit": "0eb11d6c64c962fcc35f596c167c6e38045d6cb8",
       "computedHash": "e008b7c6438240689f12be6bdd0066ae7430875862612c78100fd1095db44604",
-      "commit": "0eb11d6c64c962fcc35f596c167c6e38045d6cb8"
+      "skillPath": "skills/sepia-hemingway/SKILL.md",
+      "source": "Nanako0129/sepia",
+      "sourceType": "github"
     },
     "sepia-recreate": {
-      "source": "Nanako0129/sepia",
-      "sourceType": "github",
-      "skillPath": "skills/sepia-recreate/SKILL.md",
+      "commit": "0eb11d6c64c962fcc35f596c167c6e38045d6cb8",
       "computedHash": "45996104b75a136da1f282185fdae26544cea27bbf1650dd6f2224efdbfe904e",
-      "commit": "0eb11d6c64c962fcc35f596c167c6e38045d6cb8"
+      "skillPath": "skills/sepia-recreate/SKILL.md",
+      "source": "Nanako0129/sepia",
+      "sourceType": "github"
     },
     "sepia-refactor": {
-      "source": "Nanako0129/sepia",
-      "sourceType": "github",
-      "skillPath": "skills/sepia-refactor/SKILL.md",
+      "commit": "0eb11d6c64c962fcc35f596c167c6e38045d6cb8",
       "computedHash": "c171e5203ed8d54bdd5c3a86921b70fa153f71ccb9a0d3b4961baca9c6f0136a",
-      "commit": "0eb11d6c64c962fcc35f596c167c6e38045d6cb8"
+      "skillPath": "skills/sepia-refactor/SKILL.md",
+      "source": "Nanako0129/sepia",
+      "sourceType": "github"
     },
     "sepia-review": {
-      "source": "Nanako0129/sepia",
-      "sourceType": "github",
-      "skillPath": "skills/sepia-review/SKILL.md",
+      "commit": "0eb11d6c64c962fcc35f596c167c6e38045d6cb8",
       "computedHash": "d4f46350b6d4034b8e61087047b78ea42bba421ef275135c03c559ae48dbe242",
-      "commit": "0eb11d6c64c962fcc35f596c167c6e38045d6cb8"
+      "skillPath": "skills/sepia-review/SKILL.md",
+      "source": "Nanako0129/sepia",
+      "sourceType": "github"
     },
     "sepia-write": {
-      "source": "Nanako0129/sepia",
-      "sourceType": "github",
-      "skillPath": "skills/sepia-write/SKILL.md",
+      "commit": "0eb11d6c64c962fcc35f596c167c6e38045d6cb8",
       "computedHash": "4c7005a3384bb09eb542abe8a600b47527a63de9e94c9c08ea1b2ca562b83fe3",
-      "commit": "0eb11d6c64c962fcc35f596c167c6e38045d6cb8"
+      "skillPath": "skills/sepia-write/SKILL.md",
+      "source": "Nanako0129/sepia",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
