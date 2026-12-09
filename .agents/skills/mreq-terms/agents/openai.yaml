@@ -1,6 +1,0 @@
-interface:
-  display_name: "mreq-terms"
-  short_description: "Give the expert terms and knowledge that fit the user's prompt, then rewrite the prompt with them."
-
-policy:
-  allow_implicit_invocation: false

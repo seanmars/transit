@@ -1,6 +1,0 @@
-interface:
-  display_name: "mreq-setting"
-  short_description: "Show or change a project setting of the mreq skills, such as orchestrate mode by default."
-
-policy:
-  allow_implicit_invocation: false
